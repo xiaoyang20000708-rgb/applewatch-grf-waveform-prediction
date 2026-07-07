@@ -1,0 +1,30 @@
+project_root: "."
+dataset_root: "/path/to/downloaded/Dataset"
+trial_manifest: "/path/to/trial_manifest.csv"
+alignment_pipeline_path: "/path/to/alignment_pipeline.py"
+seed: 20260611
+activities: [walking, jogging, running]
+target_fs: 100.0
+force_threshold_n: 50.0
+n_points: 101
+alignment:
+  xcorr_max_lag: 1.25
+  min_coverage: 0.80
+waveform_qc:
+  min_stance_duration_s: 0.10
+  max_stance_duration_s: 1.20
+  min_peak_vgrf_bw: 0.50
+  max_peak_vgrf_bw: 5.00
+model:
+  batch_size: 16
+  max_epochs: 500
+  patience: 50
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  dropout: 0.20
+  filters: [32, 64, 32]
+input_configs:
+  wrist_only: X_wrist.npy
+  waist_only: X_waist.npy
+  wrist_waist: X_wrist_waist.npy
+component_order: [apGRF, mlGRF, vGRF]
