@@ -4,7 +4,7 @@ This repository contains the analysis code used for the manuscript:
 
 **Prediction of Ground Reaction Force Waveforms Using Consumer-Grade Wearable Devices and a Convolutional Neural Network**
 
-The public workflow reproduces the main analyses only. Exploratory vGRF-only scripts, tuning experiments, local debug checks, Chinese-language figures, and manuscript-formatting drafts were excluded.
+The public workflow reproduces the main analyses only. 
 
 ## Data
 
